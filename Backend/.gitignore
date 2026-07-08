@@ -1,0 +1,67 @@
+# Compiled Java files
+*.class
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+*.jar
+*.war
+*.ear
+
+# Maven Wrapper
+mvnw
+mvnw.cmd
+.mvn/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.settings/
+.vscode/
+*.code-workspace
+
+# Eclipse
+.project
+.classpath
+bin/
+.settings/
+
+# NetBeans
+nbproject/
+build/
+nbbuild/
+dist/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+application-local.properties
+application-dev.properties
+
+# Backup files
+*~
+*.bak
+*.swp
+
+# Test reports
+test-output/
+surefire-reports/
